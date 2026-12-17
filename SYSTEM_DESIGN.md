@@ -11,7 +11,7 @@ Ask a question in plain English and get the closest matching answer from the Sky
 **Indexing** (automatic when the app starts with new data)
 
 1. `load_dataset.py` reads the "QA Dataset" sheet and checks it for missing columns or cells.
-2. `rag.py` turns each Q&A pair into one chunk, and adds one chunk for each alternate phrasing in `alternate_questions.json`. It also adds 39 examples of questions it cannot answer, from `unavailable_questions.json`. That makes 254 chunks: 50 pairs, 165 phrasings and 39 unanswerable examples.
+2. `rag.py` turns each Q&A pair into one chunk, and adds one chunk for each alternate phrasing in `alternate_questions.json`. It also adds 39 examples of questions it cannot answer, from `unavailable_questions.json`. That makes 257 chunks: 50 pairs, 168 phrasings and 39 unanswerable examples.
 3. MiniLM converts each chunk into a vector of 384 numbers that represents its meaning.
 4. ChromaDB saves the vectors, text and metadata in the `chroma_db/` folder.
 
@@ -37,7 +37,7 @@ Ask a question in plain English and get the closest matching answer from the Sky
 | Decision | Choice | Why |
 |---|---|---|
 | Chunking | One Q&A pair per chunk, no overlap | Each pair is complete on its own. The longest is 62 tokens; the model's limit is 256. |
-| Alternate phrasings | 3 to 6 extra wordings per question, each linked to the same answer | One wording per topic was not enough to tell "I cancel my flight" from "my flight was cancelled". |
+| Alternate phrasings | 3 to 7 extra wordings per question, each linked to the same answer | One wording per topic was not enough to tell "I cancel my flight" from "my flight was cancelled". |
 | Unanswerable questions | Stored as examples and matched like any other chunk | "What is my seat number" resembles the seat-selection question, so a score cutoff alone cannot catch it. |
 | Long answers | Split between sentences above 200 tokens, repeating the question | Protects longer rows added later. No current row needs it. |
 | Similarity | Cosine | Compares meaning regardless of text length. 1.0 is the same meaning; near 0 is unrelated. |
