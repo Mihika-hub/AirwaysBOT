@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+# Built automatically from the data files when the app starts.
+chroma_db/
+.streamlit/secrets.toml
+# Excel lock files
+~$*

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+    <style>
+      .b{fill:#fff;stroke:#64748b;stroke-width:1.5}
+      .t{font-size:15px;font-weight:600;fill:#0f172a;text-anchor:middle}
+      .s{font-size:12.5px;fill:#475569;text-anchor:middle}
+      .h{font-size:15px;font-weight:700}
+      .l{stroke:#475569;stroke-width:1.8;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1060" height="500" fill="#fff"/>
+  <rect x="15" y="15" width="1030" height="150" rx="10" fill="#eff6ff"/>
+  <text x="32" y="42" class="h" fill="#1d4ed8">1. Indexing (first start, and whenever a data file changes): rag.py</text>
+  <rect x="35" y="65" width="170" height="75" rx="8" class="b"/><text x="120" y="97" class="t">Excel dataset</text><text x="120" y="118" class="s">50 Q&amp;A rows</text>
+  <rect x="285" y="65" width="170" height="75" rx="8" class="b"/><text x="370" y="97" class="t">Load and check</text><text x="370" y="118" class="s">load_dataset.py</text>
+  <rect x="535" y="65" width="170" height="75" rx="8" class="b"/><text x="620" y="97" class="t">Chunk</text><text x="620" y="118" class="s">Q&amp;A, rephrasings, refusals</text>
+  <path class="l" d="M205 102H283"/><path class="l" d="M455 102H533"/><path class="l" d="M620 140V208"/>
+
+  <rect x="515" y="210" width="210" height="80" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="620" y="244" class="t">all-MiniLM-L6-v2</text><text x="620" y="266" class="s">text to 384-number vector</text>
+  <rect x="825" y="210" width="200" height="80" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="925" y="244" class="t">ChromaDB</text><text x="925" y="266" class="s">chroma_db/ on disk, cosine</text>
+  <path class="l" d="M725 235H823"/><text x="774" y="226" class="s">chunks</text>
+  <path class="l" d="M725 268H823"/><text x="774" y="285" class="s">question</text>
+
+  <rect x="15" y="335" width="1030" height="150" rx="10" fill="#f5f3ff"/>
+  <text x="32" y="362" class="h" fill="#6d28d9">2. Asking (every question): app.py</text>
+  <rect x="35" y="385" width="170" height="75" rx="8" class="b"/><text x="120" y="417" class="t">User's browser</text><text x="120" y="438" class="s">localhost:8501</text>
+  <rect x="285" y="385" width="170" height="75" rx="8" class="b"/><text x="370" y="417" class="t">Streamlit page</text><text x="370" y="438" class="s">question box, results</text>
+  <rect x="825" y="385" width="200" height="75" rx="8" class="b"/><text x="925" y="417" class="t">Score check</text><text x="925" y="438" class="s">is the best match close enough?</text>
+  <path class="l" d="M205 407H283"/><path class="l" d="M285 440H207"/>
+  <path class="l" d="M370 385V250H513"/><text x="428" y="242" class="s">question</text>
+  <path class="l" d="M925 290V383"/><text x="972" y="317" class="s">top 3 matches</text>
+  <path class="l" d="M825 422H457"/><text x="640" y="412" class="s">stored answer, or "not available"</text>
+</svg>

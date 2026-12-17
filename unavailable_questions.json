@@ -1,0 +1,51 @@
+{
+  "personal_details": {
+    "message": "Sorry, that information isn't available here. I can't see individual bookings or accounts, so I don't know details such as your seat number, flight time, gate or miles balance. Please check 'Manage Booking' on the SkyNova website or app, or contact us.",
+    "examples": [
+      "What is my seat number?",
+      "Which seat am I in?",
+      "Tell me my assigned seat",
+      "What seat did I book?",
+      "What is my booking reference number?",
+      "Tell me my PNR",
+      "What is my ticket number?",
+      "What time is my flight?",
+      "When does my flight leave?",
+      "What is my flight number?",
+      "Which gate does my flight leave from?",
+      "Which terminal is my flight in?",
+      "How many miles do I have?",
+      "What is my miles balance?",
+      "Which fare did I book?",
+      "How much did I pay for my ticket?",
+      "Show me my booking details",
+      "Am I in a window seat or an aisle seat?",
+      "What time does my plane take off?",
+      "What time do I land?",
+      "How many points are in my account?",
+      "Am I a Silver or Gold member?",
+      "What meal did I order?",
+      "Did my payment go through?"
+    ]
+  },
+  "not_in_dataset": {
+    "message": "Sorry, that information isn't available here. I don't have ticket prices, routes, timetables or contact details. Please check the SkyNova website or app.",
+    "examples": [
+      "How much is a ticket to Dubai?",
+      "What is the price of a flight to London?",
+      "What is the cheapest flight to New York?",
+      "Do you fly to Paris?",
+      "Which destinations do you fly to?",
+      "What flights are there tomorrow?",
+      "What time is the next flight to Delhi?",
+      "How long is the flight to Singapore?",
+      "What is your phone number?",
+      "What is the customer service email address?",
+      "Where is your office located?",
+      "How many seats are on the plane?",
+      "What type of aircraft do you use?",
+      "What is the flight schedule for Monday?",
+      "Do you have any discount codes?"
+    ]
+  }
+}
